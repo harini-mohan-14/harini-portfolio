@@ -1,0 +1,43 @@
+HARINI M
+Aspiring Full Stack Developer
+
+Perambakkam, Tiruvallur District, Tamil Nadu, India
+Email: h64724146@gmail.com
+LinkedIn: https://www.linkedin.com/in/harini-m-134407355
+GitHub: https://github.com/harini-mohan-14
+
+PROFILE
+Aspiring Full Stack Developer interested in frontend and backend development.
+Enjoys building practical web projects and developing skills across interfaces,
+APIs, and databases.
+
+EDUCATION
+B.E. Computer Science and Engineering
+Specialization: Artificial Intelligence and Machine Learning
+Prathyusha Engineering College
+
+TECHNICAL SKILLS
+Frontend: HTML5, CSS3, JavaScript, React.js, React Router, Context API
+Backend: Node.js, Express.js, REST API Development
+Database: MongoDB, Mongoose
+Tools: Git, GitHub, Postman, VS Code
+
+PROJECTS
+
+Income and Expense Tracker
+HTML, CSS, JavaScript. Income, expense, and balance calculations; Local Storage.
+GitHub: https://github.com/harini-mohan-14/Milestone_project/tree/main/Milestone_project1
+
+E-Commerce Store
+React.js, JavaScript, React Router, Context API. Reusable components and navigation.
+GitHub: https://github.com/harini-mohan-14/Milestone_project/tree/main/Milestone_project2
+Live demo: https://shopeasy-ecommerce-store-gilt.vercel.app/
+
+Task Management API
+Node.js, Express.js, MongoDB, Mongoose. REST API CRUD operations.
+GitHub: https://github.com/harini-mohan-14/Milestone_project/tree/main/Milestone_project3
+
+Smart Waste Management System
+Academic capstone project. Status: COMPLETED.
+GitHub: https://github.com/harini-mohan-14/Capstone_Project
+Live demo: https://smart-waste-frontend-demo.vercel.app/
