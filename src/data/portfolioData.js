@@ -110,7 +110,6 @@ export const projects = [
     github:
       'https://github.com/harini-mohan-14/Capstone_Project',
     demo:
-      'https://smart-waste-frontend-demo.vercel.app/'
+      'https://smart-waste-frontend-demo-i6l647s56-harini-mohan-14.vercel.app'
   }
 ]
-  
